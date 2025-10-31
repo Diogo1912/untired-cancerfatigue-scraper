@@ -1,0 +1,32 @@
+# Reddit API credentials
+config.json
+
+# Data files (exclude default names, but allow timestamped files)
+cancer_fatigue_data.csv
+cancer_fatigue_data.json
+# Uncomment the line below if you don't want to commit timestamped data files
+# cancer_fatigue_data_*.csv
+# cancer_fatigue_data_*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
